@@ -1,0 +1,9 @@
+{
+  "name": "svitlo-data",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Збирач графіків відключень ДТЕК для апки «Світло». Автор: D.L. Elail",
+  "scripts": { "collect": "node collect.mjs" },
+  "dependencies": { "playwright": "1.49.1" }
+}
